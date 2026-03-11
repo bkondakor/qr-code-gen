@@ -1,0 +1,61 @@
+@media print {
+  body * {
+    visibility: hidden;
+  }
+
+  #qr-printable,
+  #qr-printable * {
+    visibility: visible;
+  }
+
+  #qr-printable {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    transform: translate(-50%, -50%);
+    text-align: center;
+    padding: 2cm;
+    border: 1px solid #e5e7eb;
+    border-radius: 4px;
+    background: white;
+  }
+
+  #qr-printable img,
+  #qr-printable canvas,
+  #qr-printable svg {
+    max-width: 100%;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+  }
+
+  /* Title above QR code */
+  #qr-printable [data-print-title] {
+    margin-bottom: 0.5cm;
+  }
+
+  /* Label below QR code */
+  #qr-printable [data-print-label] {
+    margin-top: 0.5cm;
+  }
+
+  /* Preserve colors when printing */
+  #qr-printable,
+  #qr-printable * {
+    color-adjust: exact;
+    -webkit-print-color-adjust: exact;
+    print-color-adjust: exact;
+  }
+
+  /* Remove shadows and decorations */
+  * {
+    box-shadow: none !important;
+    text-shadow: none !important;
+  }
+
+  /* Portrait page setup */
+  @page {
+    size: portrait;
+    margin: 1cm;
+  }
+}
