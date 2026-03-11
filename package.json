@@ -1,7 +1,7 @@
 {
   "name": "qr-code-gen",
   "private": true,
-  "homepage": "https://username.github.io/qr-code-gen/",
+  "homepage": "https://bkondakor.github.io/qr-code-gen/",
   "version": "0.0.0",
   "type": "module",
   "scripts": {
